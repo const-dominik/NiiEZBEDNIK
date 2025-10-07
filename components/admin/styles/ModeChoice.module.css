@@ -1,0 +1,24 @@
+.modeChoice {
+    display: flex;
+    justify-content: space-around;
+    margin: 1rem auto;
+    background-color: var(--secondary);
+    padding: 0.8rem;
+    border-radius: 10px;
+    max-width: 50%;
+}
+
+.modeChoice .button {
+    background-color: var(--quaternary) !important;
+    color: var(--tertiary) !important;
+    margin: 0 0.7rem !important;
+}
+
+.modeChoice .button.picked {
+    background-color: var(--tertiary) !important;
+    color: var(--quaternary) !important;
+}
+
+.modeChoice .button:hover {
+    filter: brightness(0.9);
+}

@@ -1,0 +1,22 @@
+.sourcesContainer {
+    display: flex;
+    align-content: flex-start;
+    flex-wrap: wrap;
+    padding: 0.5rem;
+    margin: 1rem 0;
+    height: 50vh;
+}
+
+.spircesContainer::-webkit-scrollbar {
+    width: 0.7rem;
+}
+
+.spircesContainer::-webkit-scrollbar-thumb {
+    background: var(--quinary);
+    border-radius: 0px 10px 10px 0px;
+}
+
+.spircesContainer::-webkit-scrollbar-track {
+    background: var(--tertiary);
+    border-radius: 0px 10px 10px 0px;
+}

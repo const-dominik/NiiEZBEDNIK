@@ -1,0 +1,15 @@
+.part {
+    width: 30%;
+    height: 50%;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.container ul {
+    color: var(--quaternary);
+}

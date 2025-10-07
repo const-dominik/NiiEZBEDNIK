@@ -1,0 +1,73 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+.list {
+    background-color: var(--quaternary);
+    border: 1px solid var(--tertiary);
+    overflow-y: auto;
+    margin: 1rem auto;
+    padding: 0;
+    border-radius: 10px;
+    max-height: 50vh;
+}
+
+.list::-webkit-scrollbar {
+    width: 0.7rem;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.list::-webkit-scrollbar-thumb {
+    background: var(--quinary);
+    border-radius: 0px 10px 10px 0px;
+}
+
+.list::-webkit-scrollbar-track {
+    background: var(--tertiary);
+    border-radius: 0px 10px 10px 0px;
+}
+
+.textColor {
+    color: var(--quaternary);
+    margin: 0;
+    text-align: center;
+}
+
+.paragraph {
+    text-align: center;
+    color: var(--quaternary);
+}
+
+.signed {
+    color: var(--quaternary);
+    text-align: right;
+    width: 100%;
+}
+
+.centerVertically {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.quickStart {
+    text-align: left;
+    color: var(--quaternary);
+}
+
+.quickStart p {
+    margin: 0;
+}
+
+.label {
+    font-weight: bold;
+    display: inline-block;
+}

@@ -1,0 +1,28 @@
+.container {
+    width: 80%;
+    margin: 1rem auto;
+    padding: 1rem 0.5rem;
+    background-color: var(--quaternary);
+    border: 1px solid var(--tertiary);
+    border-radius: 10px;
+    max-height: 50vh;
+    overflow-y: auto;
+}
+
+.container label:hover {
+    cursor: pointer;
+}
+
+.container::-webkit-scrollbar {
+    width: 0.7rem;
+}
+
+.container::-webkit-scrollbar-thumb {
+    background: var(--quinary);
+    border-radius: 0px 10px 10px 0px;
+}
+
+.container::-webkit-scrollbar-track {
+    background: var(--tertiary);
+    border-radius: 0px 10px 10px 0px;
+}

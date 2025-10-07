@@ -1,0 +1,22 @@
+.rejectButton {
+    background-color: #8b0000 !important;
+    padding: 0.5rem 0.7rem !important;
+    border: 1px solid rgb(170, 2, 2) !important;
+    color: var(--quaternary) !important;
+}
+
+.successButton {
+    background-color: #006400 !important;
+    padding: 0.5rem 0.7rem !important;
+    border: 1px solid rgb(0, 100, 0) !important;
+    color: var(--quaternary) !important;
+}
+
+.rejectButton:hover {
+    border: 1px solid red !important;
+}
+
+.info {
+    margin: 0.3rem 0;
+    color: var(--quaternary);
+}

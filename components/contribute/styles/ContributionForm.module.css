@@ -1,0 +1,36 @@
+.container {
+    border: 1px solid var(--primary);
+    margin: 0 0.5rem;
+    padding: 1rem;
+    border-radius: 10px;
+    background-color: var(--quaternary);
+    max-height: 50vh;
+}
+
+.container::-webkit-scrollbar {
+    width: 0.7rem;
+}
+
+.container::-webkit-scrollbar-thumb {
+    background: var(--quinary);
+    border-radius: 0px 10px 10px 0px;
+}
+
+.container::-webkit-scrollbar-track {
+    background: var(--tertiary);
+    border-radius: 0px 10px 10px 0px;
+}
+
+.textAlignLeft {
+    text-align: left;
+}
+
+.label {
+    font-size: 0.75rem;
+    text-align: left;
+}
+
+.submit {
+    margin: 1rem auto !important;
+    width: 100%;
+}

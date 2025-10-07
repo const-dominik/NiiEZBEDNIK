@@ -1,0 +1,20 @@
+.cloud {
+    margin: 0 auto;
+    width: 30%;
+    height: 75%;
+    padding: 1rem;
+    background-color: var(--secondary);
+    border: 2px solid var(--tertiary);
+    border-radius: 10px;
+    align-self: center;
+    top: 50%;
+    text-align: center;
+}
+
+.width90 {
+    width: 90%;
+}
+
+.width60 {
+    width: 60%;
+}

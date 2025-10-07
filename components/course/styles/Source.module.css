@@ -1,0 +1,26 @@
+.source {
+    height: 3rem;
+    border-radius: 10px;
+    max-width: 40%;
+    padding: 0 1rem;
+    margin: 0.3rem 0.2rem;
+    border: 1px solid var(--primary);
+    background: var(--quaternary);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.source span {
+    display: inline-block;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 3rem; /* Adjust this value as needed */
+}
+.source svg {
+    margin-right: 0.2rem;
+}

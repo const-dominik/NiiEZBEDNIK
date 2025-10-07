@@ -1,0 +1,22 @@
+.textColor {
+    color: var(--quaternary);
+    margin: 0;
+    text-align: center;
+}
+
+.withArrows {
+    display: flex;
+    align-items: center;
+}
+
+.withArrows > div {
+    width: 90%;
+    margin: 0 auto;
+}
+
+.withArrows > svg {
+    width: 5%;
+    cursor: pointer;
+    font-size: 5rem;
+    color: var(--quaternary);
+}
